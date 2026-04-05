@@ -1,0 +1,15 @@
+{
+  "name": "aura-og-backend",
+  "version": "1.0.0",
+  "description": "Aura OG Fortnite Launcher backend + dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start":    "node server.js",
+    "dev":      "node server.js",
+    "start:80": "cross-env PORT=80 node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cross-env": "^7.0.3"
+  }
+}
