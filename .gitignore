@@ -1,5 +1,5 @@
 node_modules/
 OGLauncher/server/node_modules/
 OGLauncher/server/dist/
-*.dll
-*.exe
+OGLauncher/launcher/*.dll
+OGLauncher/launcher/*.exe
