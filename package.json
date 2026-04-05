@@ -1,0 +1,13 @@
+{
+  "name": "auralauncher",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node OGLauncher/server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
